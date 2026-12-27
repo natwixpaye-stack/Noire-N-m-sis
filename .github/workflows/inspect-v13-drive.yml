@@ -1,0 +1,46 @@
+name: Inspecter le ZIP V1.3 Drive (sur runner GitHub, sans ROM publiee)
+on:
+  workflow_dispatch:
+    inputs:
+      drive_file_id: {description: 'ID du ZIP Drive', default: '1AQEWhKKYSXk-N00G47YdnTYycPRsj2ky', required: true}
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - name: Telecharger le ZIP Drive (7,5 Go) sur le runner
+        run: |
+          mkdir -p work reports
+          curl -L --retry 3 -o work/bundle.zip "https://drive.google.com/uc?export=download&id=${{ inputs.drive_file_id }}" || \
+          curl -L --retry 3 -o work/bundle.zip "https://drive.usercontent.google.com/download?id=${{ inputs.drive_file_id }}&export=download&confirm=t"
+          ls -lh work/bundle.zip; sha256sum work/bundle.zip | tee reports/bundle_sha256.txt
+      - name: Inventaire (metadonnees + SHA256 sources texte uniquement)
+        run: python3 tools/inventory_bundle.py work/bundle.zip reports/v13_inventory.json
+      - name: Inspecter les ROMs trouvees dans le ZIP (en-tetes uniquement, jamais uploadees)
+        run: |
+          python3 - << 'PY'
+          import zipfile, pathlib, sys
+          sys.path.insert(0,'tools')
+          from inspect_nds import inspect
+          out=pathlib.Path('reports'); out.mkdir(exist_ok=True)
+          with zipfile.ZipFile('work/bundle.zip') as z:
+              for n in z.namelist():
+                  if n.lower().endswith('.nds'):
+                      p=pathlib.Path('work')/pathlib.Path(n).name
+                      p.write_bytes(z.read(n))
+                      r=inspect(p)
+                      (out/(p.stem+'_nds_header.json')).write_text(__import__('json').dumps(r,ensure_ascii=False,indent=2),encoding='utf-8')
+                      p.unlink()
+                      print('inspecte:', n)
+          PY
+      - name: Supprimer ROM et ZIP du runner (jamais en artefact)
+        if: always()
+        run: rm -f work/bundle.zip work/*.nds; find work -type f -delete || true
+      - uses: actions/upload-artifact@v4
+        with:
+          name: v13-inventory-reports
+          path: reports/
+          retention-days: 30

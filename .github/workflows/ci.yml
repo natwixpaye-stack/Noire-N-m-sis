@@ -1,0 +1,20 @@
+name: CI V1.4 (sans ROM)
+on: [push, pull_request]
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - name: Valider localisation
+        run: python3 tools/validate_localization.py
+      - name: Valider squelette histoire
+        run: python3 tools/validate_story_localization.py
+      - name: Tests (stdlib, sans pytest requis)
+        run: |
+          python3 -c "
+          import sys; sys.path.insert(0,'tests')
+          import test_localization as a, test_inspect_nds as b
+          a.test_validator(); a.test_titles(); a.test_animation_params_shared()
+          b.test_inspect_fake_nds(); b.test_inventory_classify(); print('ALL TESTS OK')"
