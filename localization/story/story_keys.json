@@ -1,0 +1,100 @@
+{
+  "_comment": "SQUELETTE COMPLET a remplir par extraction V1.3. fr_source doit etre rempli par le dump reel; en/es/de/... par traduction. Ne pas inventer de dialogue.",
+  "categories": {
+    "01_intro_titre": [
+      "intro_ligne_1",
+      "intro_ligne_2",
+      "titre",
+      "press_start"
+    ],
+    "02_nouvelle_partie": [
+      "choix_langue",
+      "confirm_langue",
+      "choix_difficulte",
+      "confirm_difficulte"
+    ],
+    "03_menus_options_sauvegarde": [
+      "new_game",
+      "continue",
+      "options",
+      "language",
+      "save",
+      "load",
+      "save_success",
+      "save_fail",
+      "loading"
+    ],
+    "04_dialogues_histoire": [
+      "dialogue_joueur_1",
+      "dialogue_rival_1"
+    ],
+    "05_pnj_dresseurs": [
+      "pnj_ville_1",
+      "dresseur_route_1"
+    ],
+    "06_champions": [
+      "champion_dialogue_1",
+      "champion_defaite_1"
+    ],
+    "07_personnages": {
+      "n": [
+        "n_dialogue_1"
+      ],
+      "bianca": [
+        "bianca_dialogue_1"
+      ],
+      "tcheren": [
+        "tcheren_dialogue_1"
+      ],
+      "maelys": [
+        "maelys_dialogue_1"
+      ],
+      "syrha": [
+        "syrha_dialogue_1"
+      ],
+      "elior": [
+        "elior_dialogue_1"
+      ],
+      "antonin": [
+        "antonin_dialogue_1"
+      ],
+      "team_plasma": [
+        "plasma_dialogue_1"
+      ],
+      "nemesis": [
+        "nemesis_dialogue_1",
+        "nemesis_dialogue_2"
+      ]
+    },
+    "08_postgame_legendaire": [
+      "postgame_dialogue_1",
+      "quete_legendaire_1",
+      "kyurem_dialogue_1",
+      "ultra_chimeres_1"
+    ],
+    "09_systeme": [
+      "objets_1",
+      "attaques_1",
+      "talents_1",
+      "messages_combat_1",
+      "pokedex_1",
+      "tutoriels_1",
+      "boutiques_1",
+      "panneaux_1",
+      "credits_1"
+    ]
+  },
+  "template_par_cle": {
+    "fr_source": "<EXTRACTION_V13_REQUISE>",
+    "en": "",
+    "fr": "",
+    "es": "",
+    "de": "",
+    "it": "",
+    "pt-BR": "",
+    "ja": "",
+    "ko": "",
+    "zh-CN": "",
+    "pl": ""
+  }
+}

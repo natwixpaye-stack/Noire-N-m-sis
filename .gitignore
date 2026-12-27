@@ -1,0 +1,4 @@
+# JAMAIS de ROM ni d'assets Nintendo dans ce repo public
+*.nds *.zip *.7z *.xdelta *.sav
+captures/ trailer/captures/ trailer/concat_main.mp4
+__pycache__/ .pytest_cache/
