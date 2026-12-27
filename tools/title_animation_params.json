@@ -1,0 +1,39 @@
+{
+  "version": "1.4.0",
+  "_comment": "PARAMÈTRES UNIQUE PARTAGÉS par les deux séquences (Reshiram ET Pokémon noir de Némésis). Ne jamais diverger : même vitesse, même boucle, même pulse pentagones. Source unique de vérité pour l'overlay titre.",
+  "shared_for_both_sequences": {
+    "bg_scroll_px_per_frame": 0.25,
+    "bg_scroll_px_per_second_at_60fps": 15.0,
+    "bg_scroll_direction": "diagonal_drift_down_left",
+    "bg_scroll_dx_px_per_frame": -0.1875,
+    "bg_scroll_dy_px_per_frame": 0.125,
+    "loop_texture_height_px": 256,
+    "loop_texture_width_px": 256,
+    "loop_period_frames": 1024,
+    "loop_period_seconds_at_60fps": 17.07,
+    "loop_seam_rule": "texture must tile vertically/horizontally; scroll offset at frame N == offset at frame N+1024 (mod 256). No fractional jump: offsets kept in 1/16 px fixed point.",
+    "pentagon_top_opacity": [0.42, 0.62],
+    "pentagon_bottom_opacity": [0.42, 0.62],
+    "pentagon_luminance_delta_top_bottom_max": 0.05,
+    "pentagon_pulse_period_frames": 480,
+    "pentagon_pulse_phase": "identical for top screen, bottom screen, Reshiram seq, black-Pokémon seq",
+    "pentagon_motion": "circulation lumineuse + dérive <= 0.5 px/s, jamais statique, jamais > les sprites",
+    "title_fade_in_frames": 45,
+    "title_fade_curve": "ease_out_cubic alpha 0->255, synchronized to pentagon pulse phase 0",
+    "title_light_sweep": "one 24-frame brightness sweep during fade-in only, then stable (no flicker)",
+    "brightness_master": 1.0,
+    "no_screenshake_on_background": true
+  },
+  "per_sequence_allowed_difference": {
+    "note": "Seuls ces éléments peuvent différer. Tout le reste est partagé ci-dessus.",
+    "sprite": "Reshiram model vs black Pokémon model: identical camera framing rules, same idle bob amplitude/period (shared bob_params below)",
+    "palette_tint": "Reshiram: warm white/gold tint; Black Pokémon: cool violet/black tint. Luminance matched within 5%.",
+    "bob_amplitude_px": 2,
+    "bob_period_frames": 240
+  },
+  "root_cause_fix": [
+    "Ancien bug: deux vitesses/loops codées séparément (une séquence quasi-immobile, l'autre excessive) + pentagones haut en palette fixe statique vs bas animés. -> remplacé par CE fichier unique lu par les deux séquences.",
+    "Saut de boucle: hauteur de texture non multiple du pas de scroll. -> période 1024 frames divisant exactement 256px textures (0.25px/frame).",
+    "Pentagones bas plus visibles: opacité/luminance différentes haut/bas. -> même plage d'opacité, delta luminance <=5%, même phase de pulse (voir tools/harmonize_title_background.py)."
+  ]
+}

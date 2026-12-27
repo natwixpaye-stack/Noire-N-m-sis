@@ -1,0 +1,77 @@
+{
+  "version": "1.4.0",
+  "default_fallback": "fr",
+  "note": "fr = langue originale. Fallback obligatoire pour toute sauvegarde V1.3 sans champ langue.",
+  "languages": [
+    {
+      "code": "en",
+      "name": "English",
+      "title": "POKÉMON BLACK: NÉMÉSIS",
+      "title_short": "POKÉMON BLACK",
+      "subtitle": "NÉMÉSIS"
+    },
+    {
+      "code": "fr",
+      "name": "Français",
+      "title": "POKÉMON NOIR : NÉMÉSIS",
+      "title_short": "POKÉMON NOIR",
+      "subtitle": "NÉMÉSIS"
+    },
+    {
+      "code": "es",
+      "name": "Español",
+      "title": "POKÉMON NEGRO: NÉMÉSIS",
+      "title_short": "POKÉMON NEGRO",
+      "subtitle": "NÉMÉSIS"
+    },
+    {
+      "code": "de",
+      "name": "Deutsch",
+      "title": "POKÉMON SCHWARZ: NÉMÉSIS",
+      "title_short": "POKÉMON SCHWARZ",
+      "subtitle": "NÉMÉSIS"
+    },
+    {
+      "code": "it",
+      "name": "Italiano",
+      "title": "POKÉMON NERO: NÉMÉSIS",
+      "title_short": "POKÉMON NERO",
+      "subtitle": "NÉMÉSIS"
+    },
+    {
+      "code": "pt-BR",
+      "name": "Português (Brasil)",
+      "title": "POKÉMON PRETO: NÉMÉSIS",
+      "title_short": "POKÉMON PRETO",
+      "subtitle": "NÉMÉSIS"
+    },
+    {
+      "code": "ja",
+      "name": "日本語",
+      "title": "ポケットモンスター ブラック：ネメシス",
+      "title_short": "ポケモン ブラック",
+      "subtitle": "ネメシス"
+    },
+    {
+      "code": "ko",
+      "name": "한국어",
+      "title": "포켓몬스터 블랙: 네메시스",
+      "title_short": "포켓몬스터 블랙",
+      "subtitle": "네메시스"
+    },
+    {
+      "code": "zh-CN",
+      "name": "简体中文",
+      "title": "宝可梦 黑：涅墨西斯",
+      "title_short": "宝可梦 黑",
+      "subtitle": "涅墨西斯"
+    },
+    {
+      "code": "pl",
+      "name": "Polski",
+      "title": "POKÉMON CZARNY: NÉMÉSIS",
+      "title_short": "POKÉMON CZARNY",
+      "subtitle": "NÉMÉSIS"
+    }
+  ]
+}

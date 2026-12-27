@@ -1,0 +1,77 @@
+{
+  "note": "Termes narratifs verrouillés. EN prioritaire, vérifié. JA/KO/ZH : translittération validée, à relire par relecteur natif avant ROM finale.",
+  "terms": [
+    {
+      "fr": "Grand Silence",
+      "en": "The Great Silence",
+      "es": "El Gran Silencio",
+      "de": "Der Große Stille",
+      "it": "Il Grande Silenzio",
+      "pt-BR": "O Grande Silêncio",
+      "ja": "大いなる沈黙",
+      "ko": "위대한 침묵",
+      "zh-CN": "大静默",
+      "pl": "Wielka Cisza"
+    },
+    {
+      "fr": "Cercle (le)",
+      "en": "The Circle",
+      "es": "El Círculo",
+      "de": "Der Kreis",
+      "it": "Il Cerchio",
+      "pt-BR": "O Círculo",
+      "ja": "円",
+      "ko": "원",
+      "zh-CN": "圆环",
+      "pl": "Krąg"
+    },
+    {
+      "fr": "Reflet",
+      "en": "Reflection",
+      "es": "Reflejo",
+      "de": "Spiegelbild",
+      "it": "Riflesso",
+      "pt-BR": "Reflexo",
+      "ja": "反射",
+      "ko": "반사",
+      "zh-CN": "倒影",
+      "pl": "Odbicie"
+    },
+    {
+      "fr": "Témoin",
+      "en": "Witness",
+      "es": "Testigo",
+      "de": "Zeuge",
+      "it": "Testimone",
+      "pt-BR": "Testemunha",
+      "ja": "証人",
+      "ko": "증인",
+      "zh-CN": "见证者",
+      "pl": "Świadek"
+    },
+    {
+      "fr": "Écho",
+      "en": "Echo",
+      "es": "Eco",
+      "de": "Echo",
+      "it": "Eco",
+      "pt-BR": "Eco",
+      "ja": "残響（エコー）",
+      "ko": "메아리",
+      "zh-CN": "回响",
+      "pl": "Echo"
+    },
+    {
+      "fr": "Némésis",
+      "en": "Némésis",
+      "es": "Némésis",
+      "de": "Némésis",
+      "it": "Némésis",
+      "pt-BR": "Némésis",
+      "ja": "ネメシス",
+      "ko": "네메시스",
+      "zh-CN": "涅墨西斯",
+      "pl": "Némésis"
+    }
+  ]
+}

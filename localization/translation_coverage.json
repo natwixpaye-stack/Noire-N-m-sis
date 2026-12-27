@@ -1,0 +1,17 @@
+{
+  "version": "1.4.0",
+  "honest_status": {
+    "ui_title_boot_scope": {
+      "translated_keys": 16,
+      "languages": 10,
+      "coverage_of_defined_ui_keys": "100%",
+      "note": "Vérifié par tests/test_localization.py — aucun clé manquante, aucun 'NOIR' en EN."
+    },
+    "story_dialogues": {
+      "status": "PENDING_SOURCE_EXTRACTION",
+      "claimed_percent": 0,
+      "note": "Le ZIP V1.3 (7,5 Go) n'a pas été téléchargé (limite connecteur 100 Mo, consigne <100 Mo). La V1.3 annonçait ~1/3 EN selon le brief : NON certifié ici. Aucun pourcentage inventé. L'extraction des textes (scripts/dialogues) dans le repo est requise pour appliquer glossary.json + ui_strings.json puis traduire les 9 autres langues."
+    },
+    "pokemon_moves_abilities_items": "PENDING_SOURCE_EXTRACTION — utiliser les noms officiels localisés des jeux DS sources par langue, ne pas traduire à la main."
+  }
+}

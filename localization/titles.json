@@ -1,0 +1,47 @@
+{
+  "en": {
+    "title": "POKÉMON BLACK: NÉMÉSIS",
+    "rationale": "Forme commerciale anglophone naturelle (official EN naming pattern 'Pokémon Black'). 'NOIR' interdit dans ce fichier.",
+    "forbidden": [
+      "NOIR"
+    ]
+  },
+  "fr": {
+    "title": "POKÉMON NOIR : NÉMÉSIS",
+    "rationale": "Titre original V1.3, inchangé."
+  },
+  "es": {
+    "title": "POKÉMON NEGRO: NÉMÉSIS",
+    "rationale": "Calle esp. officielle : Pokémon Negro."
+  },
+  "de": {
+    "title": "POKÉMON SCHWARZ: NÉMÉSIS",
+    "rationale": "Allemand officiel : Pokémon Schwarz."
+  },
+  "it": {
+    "title": "POKÉMON NERO: NÉMÉSIS",
+    "rationale": "Italien officiel : Pokémon Nero."
+  },
+  "pt-BR": {
+    "title": "POKÉMON PRETO: NÉMÉSIS",
+    "rationale": "Portugais brésilien officiel : Pokémon Preto."
+  },
+  "ja": {
+    "title": "ポケットモンスター ブラック：ネメシス",
+    "title_logo_short": "ポケモン ブラック：ネメシス",
+    "rationale": "Nom complet officiel JP ; version courte pour le logo DS. NÉMÉSIS translittéré ネメシス, jamais traduit."
+  },
+  "ko": {
+    "title": "포켓몬스터 블랙: 네메시스",
+    "rationale": "Coréen officiel : 포켓몬스터 블랙. NÉMÉSIS = 네메시스."
+  },
+  "zh-CN": {
+    "title": "宝可梦 黑：涅墨西斯",
+    "title_full": "精灵宝可梦 黑：涅墨西斯",
+    "rationale": "Chinois simplifié. NÉMÉSIS translittéré 涅墨西斯 (translittération, sens 'Némésis' conservé). Vérifier la marque locale (宝可梦 vs 精灵宝可梦) avant impression définitive."
+  },
+  "pl": {
+    "title": "POKÉMON CZARNY: NÉMÉSIS",
+    "rationale": "Polonais : Pokémon Czarny."
+  }
+}
